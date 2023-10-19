@@ -1,3 +1,28 @@
+## Het maken van components
+
+Net als sveltekit werk je binnen gatsby ook met components. Dit is wel heel anders dan sveltekit omdat er wat meer omheen staat en je kan niet simpelweg je script en je css binnen het component schrijven. Dit zorgt er voor dat ik alle css die in components gemaakt is in sveltekit, in een groot css bestand moet doen. Nu overlapt wel alles omdat we in elk sveltekit component de naam section, ul, div, h2 enz gemaakt hebben. Dit moet nu allemaal specifiek zijn.
+
+Hier is te zien hoe een skelet van een component er uit ziet.
+
+```javascript
+import React from "react";
+
+export default function Intro() {
+
+    return (
+        <div>
+            <h1>Hello World</h1>
+        </div>
+    )
+}
+```
+
+Dit kan je dan ergens anders weer inladen op deze manier:
+
+```javascript
+import Intro from "../components/Intro"
+```
+
 ## Client side JavaScript
 
 Ik liep al snel tegen een probleem aan. Ik kon geen client side JavaScript schrijven in mijn components. Ik kon de kaart zo dus niet aanroepen vanuit leaflet. Sterker nog ik kan niet in de <head> werken van mijn html bestand omdat dat pas gegenereerd wordt wanneer de website gebuild wordt. 
