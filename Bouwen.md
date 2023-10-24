@@ -38,3 +38,28 @@ Dit is hoe ik mijn index.js Helmet geschreven heb, hier staat ook dat het type b
   <script src="/script/terminal-logic.js" type="text/javascript" />
 </Helmet>
 ```
+
+## Verbinden met contentful
+
+```javascript
+module.exports = {
+  siteMetadata: {
+    // Your site metadata here
+  },
+  plugins: [
+    // ... other plugins
+    'gatsby-plugin-react-helmet',
+    `gatsby-plugin-image`,
+
+    {
+      resolve: `gatsby-source-contentful`,
+      options: {
+        spaceId: `hm6h2w79hv52`,
+        accessToken: `caiMI-M80qccTUrf1tR937C0GNfN_jRQKynLty4Hi5A`
+      }
+    }
+  ],
+};
+```
+
+![image](https://github.com/Knetters/choices-choices-the-tech-stack/assets/60781257/1b904e69-db80-42cb-b53d-953e162f3e4a)
