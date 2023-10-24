@@ -55,7 +55,7 @@ module.exports = {
       resolve: `gatsby-source-contentful`,
       options: {
         spaceId: `hm6h2w79hv52`,
-        accessToken: `caiMI-M80qccTUrf1tR937C0GNfN_jRQKynLty4Hi5A`
+        accessToken: ``
       }
     }
   ],
