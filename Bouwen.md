@@ -40,6 +40,7 @@ Dit is hoe ik mijn index.js Helmet geschreven heb, hier staat ook dat het type b
 ```
 
 ## Verbinden met contentful
+Omdat ik een aantal errors kreeg tijdens het installeren van de dependencies van cosmic heb ik besloten over te stappen naar contentful. Ik heb de dependencies geinstalleerd en in mijn ``gatsby-convig.js` de plugin toegoevoegd samen met het id van mijn headless cms en de API key. (Die ik hier niet heb staan)
 
 ```javascript
 module.exports = {
