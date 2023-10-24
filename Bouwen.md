@@ -63,6 +63,8 @@ module.exports = {
 };
 ```
 
+Hier is een query simulator van gatsby te zien. Hier staat nu ook de data die ik van contentful fetch. Ik kan met de query die ik hieronder heb gemaakt projecten inladen met de bijbehordende data.
+
 ![image](https://github.com/Knetters/choices-choices-the-tech-stack/assets/60781257/1b904e69-db80-42cb-b53d-953e162f3e4a)
 
 ![image](https://github.com/Knetters/choices-choices-the-tech-stack/assets/60781257/54a4aa2b-0dfe-40f1-8d3c-eaef0d035c21)
