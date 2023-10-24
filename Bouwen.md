@@ -63,3 +63,6 @@ module.exports = {
 ```
 
 ![image](https://github.com/Knetters/choices-choices-the-tech-stack/assets/60781257/1b904e69-db80-42cb-b53d-953e162f3e4a)
+
+![image](https://github.com/Knetters/choices-choices-the-tech-stack/assets/60781257/54a4aa2b-0dfe-40f1-8d3c-eaef0d035c21)
+
