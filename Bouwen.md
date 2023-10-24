@@ -67,5 +67,7 @@ Hier is een query simulator van gatsby te zien. Hier staat nu ook de data die ik
 
 ![image](https://github.com/Knetters/choices-choices-the-tech-stack/assets/60781257/1b904e69-db80-42cb-b53d-953e162f3e4a)
 
+Op dit moment krijg ik een foutmeliding waarin gezegd wordt dat de fout waarschijnlijk niet bij mij ligt maar bij de plugin van gatsby zelf...
+
 ![image](https://github.com/Knetters/choices-choices-the-tech-stack/assets/60781257/54a4aa2b-0dfe-40f1-8d3c-eaef0d035c21)
 
