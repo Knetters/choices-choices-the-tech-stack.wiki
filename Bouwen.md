@@ -71,3 +71,15 @@ Op dit moment krijg ik een foutmeliding waarin gezegd wordt dat de fout waarschi
 
 ![image](https://github.com/Knetters/choices-choices-the-tech-stack/assets/60781257/54a4aa2b-0dfe-40f1-8d3c-eaef0d035c21)
 
+## Nieuwe vorm van JavaScript schrijven
+Net als hoe je in SvelteKit `Onmount()` kon gebruiken om JavaScript te schrijven kan je in Gatsby blijkbaar via react iets gelijks gebruiken. Als je `useEffect` importeert vanuit react: `import React, { useEffect } from "react"` dan kan je op deze manier je normale JavaScript schrijven:
+```javascript
+// nav toggle - select button and links
+const navToggle = document.querySelector("#navToggle");
+const nav = document.querySelector("#nav-links");
+
+// add event listener
+navToggle.addEventListener("click", () => {
+nav.classList.toggle("nav-open");
+});
+```
