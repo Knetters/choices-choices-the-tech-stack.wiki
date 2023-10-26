@@ -69,6 +69,7 @@ Hier is een query simulator van gatsby te zien. Hier staat nu ook de data die ik
 
 ## Content inladen vanuit contentful
 Ik heb in het component waar ik mijn code wil inladen dezelfde query gebruikt als in de query simulator. Namelijk zo:
+
 ```javascript
 const data = useStaticQuery(graphql`
   query MyQuery {
@@ -100,7 +101,30 @@ const data = useStaticQuery(graphql`
 `);
 ```
 
-Op dit moment krijg ik een foutmeliding waarin gezegd wordt dat de fout waarschijnlijk niet bij mij ligt maar bij de plugin van gatsby zelf...
+Dit kan ik dan best makkelijk inladen in mijn html op deze manier:
+
+```html
+<ul>
+  {projects.map((project) => (
+    <a href="#">
+      <li>
+        <div class="horizontal-flex">
+          <img src={project.node.image.url} alt="" />
+          <div class="project-text">
+            <span>{project.node.categorie}</span>
+            <h3>{project.node.title}</h3>
+            <i class="fa fa-arrow-right" aria-hidden="true"></i>
+          </div>
+        </div>
+      </li>
+    </a>
+  ))}
+</ul>
+```
+
+Hier heb ik een loop geschreven in een `ul` element zodat alle `li` elementen gelooped worden.
+
+Af en toe krijg ik een foutmeliding waarin gezegd wordt dat er waarschijnlijk een bug in de plugin van contentful zit. Hopelijk wordt dit snel opgelost!
 
 ![image](https://github.com/Knetters/choices-choices-the-tech-stack/assets/60781257/54a4aa2b-0dfe-40f1-8d3c-eaef0d035c21)
 
